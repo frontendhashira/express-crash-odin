@@ -1,0 +1,10 @@
+body {
+	color: red;
+}
+
+footer ul {
+	display: flex;
+	gap: 4px;
+	list-style: none;
+	padding: 0;
+}
